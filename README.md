@@ -63,7 +63,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [AnyShare](https://anyshare.ai) | Drop a file, folder or zip and get a shareable page (HTML, Markdown, PDF, React). REST API, CLI and MCP server for AI agents. | Free, no signup to share; links last 30 days with a free account. |
 | [Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/quotas) | Static sites with Git-based deployments. | 100 GB bandwidth/month, 500 MB across environments, 2 custom domains. |
 | [BrewPage](https://brewpage.app) | Instant hosting for HTML, Markdown, JSON, key-value data, files and multi-file static sites. REST API + MCP server (AI/agent-friendly). | Free, no signup, fast. |
-| [Cloudflare Pages](https://pages.cloudflare.com) | JAMstack with edge. | Unlimited sites, unlimited bandwidth. |
+| [Cloudflare Pages](https://pages.cloudflare.com) | Deploy static sites to Cloudflare’s global network. | Unlimited sites, unlimited bandwidth. |
 | [Codeberg Pages](https://codeberg.org) | Gitea hosting. | Unlimited repos. |
 | [deed.page](https://deed.page) | Static hosting API for AI agents: publish an HTML file or a folder to a permanent subdomain URL with one curl request or the MCP server. | 25 sites, 25 MB per site, 60 publishes/hour, 1 custom domain; no account or card. |
 | [Deploy Now](https://deploynow.space) | GitHub-powered deploys. | 3 projects, custom domains. |
@@ -71,7 +71,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Drive to Web](https://drv.tw) | Drive-based hosting. | Unlimited sites. |
 | [FileShare Pro](https://file-share-pro.com) | Upload an HTML file or PDF and get a link; guests comment on the page without an account. MCP server, REST API and CLI. | 50 files, 1 GB storage, 100 MB per file, badge on shared pages. |
 | [Framagit Pages](https://framagit.org) | OSS Git hosting. | Unlimited projects. |
-| [GitHub Pages](https://pages.github.com) | Repo websites. | Unlimited sites. |
+| [GitHub Pages](https://pages.github.com) | Publish a website directly from a GitHub repository. | Unlimited sites. |
 | [GitLab Pages](https://gitlab.com) | CI-based hosting. | Unlimited projects. |
 | [harvis.dev](https://harvis.dev) | Zero-setup static hosting: run npx harvis or drag a folder in and get a live URL in seconds. CLI, drag-and-drop, HTTP API and MCP server for AI agents; built-in form handling. | Free for small sites, no signup for first deploy. |
 | [host-html](https://host-html.com) | API-first hosting site for static HTML pages, with password protection, analytics and other paid features. | 5 sites, 1 MB storage per site, no card. |
@@ -80,7 +80,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-overview) | Host HTML and JavaScript demos. | Static Spaces are free. Gradio and Docker Spaces require a paid plan. |
 | [Kinsta Static Hosting](https://kinsta.com) | Premium static CDN. | 100 sites. |
 | [Neocities](https://neocities.org) | Retro static hosting. | 1 GB storage. |
-| [Netlify](https://www.netlify.com) | Automate modern web projects. | Unlimited sites, 100 GB/mo bandwidth. |
+| [Netlify](https://www.netlify.com) | Build and publish sites automatically from Git. | Unlimited sites, 100 GB/mo bandwidth. |
 | [Nippy](https://nippy.host) | Drag in files, photos, or a whole folder and get a permanent public link — static sites or any files, no build step. Handy for sharing AI-generated pages and docs. | 1 site, 25 MB storage, no card. |
 | [OneClickLive](https://oneclicklive.app) | Paste HTML/JSX, get a live HTTPS URL in 3 seconds. Auto-wraps React without a build step. | No account required for first deploy. |
 | [Pagehaus](https://pagehaus.app) | Hosting for plain HTML sites: upload in the browser, over SFTP, with a CLI, or from Claude and ChatGPT over MCP. Server Side Includes, contact forms, Markdown blog. | 1 site, 250 MB, 20 GB/mo traffic, 50 form messages/mo, HTTPS on pagehaus.site; no card. |
@@ -95,7 +95,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Surge](https://surge.sh) | CLI static deploy. | Unlimited sites. |
 | [Telegra.ph](https://telegra.ph) | Instant Markdown pages. | Unlimited posts. |
 | [Txti](https://txti.es) | Markdown pages. | Unlimited pages. |
-| [Vercel](https://vercel.com) | Frontend-first deploys. | Unlimited sites, 100 GB/mo bandwidth. |
+| [Vercel](https://vercel.com) | Deploy frontend apps built with Next.js or React. | Unlimited sites, 100 GB/mo bandwidth. |
 | [Webly](https://webly.ai) | Website hosting for AI agents: publish static files or a folder to a live URL from an agent over MCP or the helper script, with drafts, version history and forms. | 25 sites, 1 GB storage, 100 MB max file, webly.site subdomain only (custom domains on paid plans), Webly badge shown; no card. |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
@@ -120,7 +120,7 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 | [Deployka](https://deployka.dev) | Telegram, Discord and WhatsApp bot and small Python/Node.js app hosting from a ZIP or GitHub, with HTTPS, logs and a persistent /data disk. | Free Nano: 1 project, 128 MB RAM, 256 MB disk, up to 30 days, no card; the slot is released after 7 idle days. |
 | [FadeHost](https://fadehost.com/app-hosting/) | Discord and Telegram bot and app hosting with GitHub deploy. | 256 MB app, runs around the clock, web address sleeps when idle, no card. |
 | [Fenix Web Server](https://fenixwebserver.com) | Local-to-public. | Unlimited hosts. |
-| [Firebase](https://firebase.google.com) | Hosting + DB. | 10 GB transfer. |
+| [Firebase](https://firebase.google.com) | Host web apps and connect them to a database. | 10 GB transfer. |
 | [FreeFlarum](https://freeflarum.com) | Forum hosting. | 250 users. |
 | [Freehostia](https://freehostia.com) | cPanel hosting. | 250 MB storage. |
 | [FreeHostingNoAds](https://freehostingnoads.net) | PHP hosting. | Unlimited bandwidth. |
@@ -138,7 +138,7 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 | [PythonAnywhere](https://www.pythonanywhere.com/pricing/) | Python web hosting with browser consoles. | 1 web app on a PythonAnywhere subdomain, 2 consoles and restricted outbound internet access. |
 | [Qoddi](https://qoddi.com) | Heroku-like PaaS. | 1 app free. |
 | [Raven Host](https://ravenhost.space) | Discord bot & app hosting. | 24/7, 75% CPU / 1 GB / 5 GB, free forever. |
-| [Render](https://render.com) | App & DB hosting. | 750 hrs/mo. |
+| [Render](https://render.com) | Host web apps, backend APIs and databases. | 750 hours per month. |
 | [shinyapps.io](https://www.shinyapps.io/) | Publish interactive Shiny dashboards. | 5 applications sharing 25 active hours/month. |
 | [SnapDeploy](https://snapdeploy.dev) | Docker container hosting on AWS. | 4 containers, 100 hrs/mo, no card. |
 | [SourceForge](https://sourceforge.net) | OSS hosting. | Unlimited projects. |
@@ -160,7 +160,7 @@ Functions and edge compute billed per request.
 |---|---|---|
 | [AWS Lambda](https://aws.amazon.com/lambda) | Serverless compute. | 1M req/month. |
 | [Azure Functions](https://azure.microsoft.com/en-us/pricing/details/functions/) | Event-driven functions on Azure. | Consumption plan includes 1 million requests and 400,000 GB-seconds/month per pay-as-you-go subscription. Overage charges apply. |
-| [Cloudflare Workers](https://workers.cloudflare.com) | Edge compute. | 100k req/day. |
+| [Cloudflare Workers](https://workers.cloudflare.com) | Run serverless functions close to your users. | 100,000 requests per day. |
 | [Deno Deploy](https://deno.com/deploy) | Global serverless platform for JavaScript and TypeScript apps | 1M requests/month, 20 GiB transfer |
 | [Fastly Compute](https://www.fastly.com/pricing) | Run WebAssembly applications at the edge. | 10 million Compute requests and 100 million vCPU milliseconds/month. Additional usage is billed. |
 | [Firebase Functions](https://firebase.google.com/products/functions) | Serverless backend. | Free invocations. |
@@ -177,7 +177,7 @@ Virtual machines and cloud credits. Most need a credit card.
 | Service | Description | Free Tier Highlights |
 |---|---|---|
 | [Alibaba Cloud](https://alibabacloud.com) | ECS free tier. | 1-year free. |
-| [AWS Lightsail](https://aws.amazon.com/lightsail) | VPS instances. | 750 hrs/mo. |
+| [AWS Lightsail](https://aws.amazon.com/lightsail) | VPS instances. | 750 hours per month. |
 | [Google Cloud](https://cloud.google.com) | Compute Engine. | e2-micro always free. |
 | [Linode (Akamai)](https://linode.com) | Shared CPU VPS. | $100 credit. |
 | [Microsoft Azure](https://azure.microsoft.com) | App Service & VM. | 12-month free. |
@@ -228,10 +228,10 @@ Free hosting built and run by **solo devs and small hobby teams**. Made somethin
 | [DropHost](https://drophost.pages.dev/) | Publish static sites from a folder or ZIP and collect HTML form replies in a browser-managed inbox. | 25 active sites per browser, 150 files and 25 MB per deploy, 10 MB per file, 1,000 form submissions per month. |
 | [droply](https://droply.so) | Upload an HTML file, a zipped static site, a PDF or other files and get a link on a droply.page subdomain. Publish from the browser, a CLI, a REST API or an MCP connector for Claude and ChatGPT. | 1 project, 10 MB, 5,000 visits/month, droply badge on free pages; 24-hour links without an account. |
 | [Handoff](https://handoff.host) | Upload an HTML, Markdown or image file and get a link at handoff.host/@you/slug. Uploading again to the same slug makes a new version at the same link; older versions stay at /v/1/, /v/2/. Dashboard upload, REST API and an agent skill. | 5 files, 2 MB pages, 5 MB images, small Handoff bar on shared pages; account needed to upload, no card. |
-| [Sobolak Hosting](https://sobolak.org) | Free hosting for websites. Upload your files or a whole folder. | 1 site, 5 GB storage, HTTPS, a name.sobolak.site address; no card needed. WordPress and your own domain need a paid plan, from $3/month. |
 | [King's Domain](https://kingsdomain.uk) | Discord bot hosting for Node.js and Python, and Minecraft servers. Small UK host. | 1 bot or Minecraft server per person. Bot: 512 MB RAM, half a CPU core, 2 GB storage, 1 backup. No card, nothing to renew. Needs Discord membership, limited places, non-commercial use. Unused servers stop after 7 days and are deleted after 21 (from 10 January 2027). |
 | [Kiwifold](https://kiwifold.com) | Upload a finished static site, a ZIP or a file such as a PDF and get a link. Publish from the browser, a REST API or an MCP connector for Claude and ChatGPT. | 5 projects, 500 MB storage, custom domains, no badge; account needed, no card. Free links are not shown in search engines, your own domain is. |
 | [PlankHot](https://plankhot.xyz/) | Free subdomain static hosting with GitHub login, plus Node.js app hosting and PHP/MariaDB virtual hosting (SFTP). Japan node, HTTPS included. | 3 static sites, 20 MB per site; Node.js 3-day trial; PHP virtual host free for 1 month (512 MB RAM, 2 GB storage, 1 GB database). No card; paid plans in USDT. |
+| [Sobolak Hosting](https://sobolak.org) | Free hosting for websites. Upload your files or a whole folder. | 1 site, 5 GB storage, HTTPS, a name.sobolak.site address; no card needed. WordPress and your own domain need a paid plan, from $3/month. |
 | [Stacktree](https://stacktr.ee) | Private links for HTML pages. Upload a file, or have an AI assistant publish it over MCP or the REST API. Every link is unguessable and can carry a passcode. | 3 pages, 25 MB per page, each live 7 days; a first page with no account lasts 24 hours. |
 | [Tinyworks](https://tinyworks.io) | Put an HTML file, a ZIP, a PDF or a page from Claude or ChatGPT online, and edit it with AI. | 1 website up to 5 MB, no end date, no card. Shows a small badge, not shown in search engines. |
 

@@ -33,6 +33,8 @@ jobs:
             --jq '.[] | [.login, .avatar_url, .html_url] | @tsv' > stars.tsv
           gh api --paginate "repos/${{ github.repository }}/forks?per_page=100&sort=oldest" \
             --jq '.[] | .owner | [.login, .avatar_url, .html_url] | @tsv' > forks.tsv
+          gh api --paginate "repos/${{ github.repository }}/contributors?per_page=100" --jq '.[].login' > contributors.txt
+          python3 .github/scripts/community_stats.py
           wc -l stars.tsv forks.tsv
 
       - name: Render walls into CONTRIBUTORS.md
@@ -81,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add CONTRIBUTORS.md
+          git add CONTRIBUTORS.md assets/community.json
           if git diff --cached --quiet; then
             echo "Walls are already up to date."
             exit 0

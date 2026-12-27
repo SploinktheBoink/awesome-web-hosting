@@ -32,6 +32,7 @@
   <script defer src="assets/site.js"></script>
 </head>
 <body>
+  <a class="skip" href="#browse">Skip to providers</a>
   <header>
     <div class="wrap bar">
       <a class="brand" href="./"><img src="assets/mark.svg" width="33" height="33" alt="">Awesome Web Hosting</a>
@@ -53,25 +54,51 @@
     <section class="hero">
       <div class="wrap">
         <div class="intro">
-          <div class="eyebrow">Community curated</div>
+          <div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 24 20"><path d="M7 4h2v4h2v2h4v2h-4v2H9v4H7v-4H5v-2H1v-2h4V8h2zM18 0h2v3h3v2h-3v3h-2V5h-3V3h3zM18 14h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg>Community curated</div>
           <h1>Find <em>free hosting.</em></h1>
-          <p>Explore <strong id="total"></strong> hosting providers for your next project.</p>
+          <p>Compare <strong id="total"></strong> free hosting providers<span> for your next project</span>.</p>
           <label class="search">
             <svg><use href="assets/icons.svg#search"/></svg>
-            <input type="search" aria-label="Search hosting providers" placeholder="Search providers or features…">
+            <input type="search" aria-label="Search hosting providers" aria-keyshortcuts="/" placeholder="Search providers or features…">
             <kbd>/</kbd>
           </label>
         </div>
       </div>
     </section>
-    <section class="wrap directory">
-      <div id="filters" role="group" aria-label="Categories"></div>
+    <aside class="community" aria-label="Project statistics">
+      <div class="wrap metrics">
+        <a href="https://github.com/nuhmanpk/Awesome-Web-Hosting/stargazers"><svg aria-hidden="true"><use href="assets/icons.svg#star"/></svg><strong id="stars">—</strong> Stars</a>
+        <a href="CONTRIBUTORS.html"><svg aria-hidden="true"><use href="assets/icons.svg#people"/></svg><strong id="contributors">—</strong> Contributors</a>
+        <span><svg aria-hidden="true"><use href="assets/icons.svg#eye"/></svg><strong id="visits">—</strong> Visits</span>
+        <a href="#status"><svg aria-hidden="true"><use href="assets/icons.svg#activity"/></svg><strong id="reachable">—</strong> Reachable</a>
+        <a href="https://github.com/nuhmanpk/Awesome-Web-Hosting/actions/workflows/update-status.yml"><svg aria-hidden="true"><use href="assets/icons.svg#circle-check"/></svg><strong id="workflow">—</strong> Status check</a>
+        <a href="https://github.com/nuhmanpk/Awesome-Web-Hosting/blob/main/LICENSE"><svg aria-hidden="true"><use href="assets/icons.svg#license"/></svg><strong>MIT</strong> License</a>
+      </div>
+    </aside>
+    <section id="browse" tabindex="-1" class="wrap directory">
+      <div id="filters" role="group" aria-label="Categories and recency">
+        <button id="recent" aria-pressed="false" hidden><svg aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Recently added</button>
+      </div>
       <div class="tools">
-        <h2 aria-live="polite">All providers</h2>
+        <div class="directory-heading">
+          <h2 tabindex="-1" aria-live="polite" aria-atomic="true">All providers</h2>
+          <a class="add-provider" href="https://github.com/nuhmanpk/Awesome-Web-Hosting/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Add provider
+          </a>
+        </div>
+        <button id="more" popovertarget="options"><svg aria-hidden="true"><use href="assets/icons.svg#filters"/></svg>Filters</button>
+        <div popover id="options">
+          <label for="project">Recommended for</label>
+          <select id="project"><option value="">Any project</option></select>
+          <label><input type="checkbox" id="online"> Online at last check</label>
+          <label><input type="checkbox" id="cardless"> No card required</label>
+          <button id="clearOptions">Reset filters</button>
+        </div>
         <label class="sort">
           <svg><use href="assets/icons.svg#arrow-up-down"/></svg>
           <select aria-label="Sort providers">
             <option value="featured">Featured</option>
+            <option value="newest">Newest first</option>
             <option value="az">Name A–Z</option>
             <option value="za">Name Z–A</option>
           </select>
@@ -82,12 +109,50 @@
           <button aria-label="List view" data-view="list"><svg><use href="assets/icons.svg#list"/></svg></button>
         </div>
       </div>
+      <div id="active"></div>
       <p id="report" hidden></p>
       <p id="notice" role="status">Loading providers…</p>
       <noscript>Enable JavaScript or <a href="https://github.com/nuhmanpk/Awesome-Web-Hosting">browse the directory on GitHub</a>.</noscript>
+      <template id="sponsorCard">
+        <aside class="feature-slot" aria-label="Sponsorship opportunity">
+          <div>
+            <span class="eyebrow">
+              <svg aria-hidden="true" viewBox="0 0 13 11"><path d="M2 0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1V1h1z"/></svg>
+              Sponsor the directory
+            </span>
+            <h3>Get featured here</h3>
+          </div>
+          <p>Introduce your hosting service to developers looking for a home for their next project.</p>
+          <a href="mailto:nuhmanpk7@gmail.com">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+            Email me
+          </a>
+        </aside>
+      </template>
       <div id="results"></div>
       <div id="empty" hidden><p></p><button>Show all providers</button></div>
     </section>
+    <div id="tray" hidden role="region" aria-label="Comparison selection">
+      <span id="selection" role="status"></span>
+      <div id="choices"></div>
+      <button id="clearCompare">Clear</button>
+      <button id="compareNow" aria-haspopup="dialog">Compare</button>
+    </div>
+    <dialog id="comparison" aria-labelledby="compareTitle">
+      <form method="dialog"><h2 id="compareTitle">Compare providers</h2><button autofocus aria-label="Close comparison"><svg aria-hidden="true"><use href="assets/icons.svg#x"/></svg></button></form>
+      <div class="matrix" tabindex="0" role="region" aria-label="Provider comparison"><table aria-labelledby="compareTitle"></table></div>
+      <p>Free plans can change. Check each provider’s pricing before signing up.</p>
+    </dialog>
+    <aside id="navigator" aria-label="Directory navigation" hidden>
+      <button id="jump" aria-label="Find and jump to provider" title="Find and jump to provider" popovertarget="finder"><svg aria-hidden="true"><use href="assets/icons.svg#search"/></svg></button>
+      <input type="range" min="0" max="1000" value="0" aria-label="Page scroll position">
+      <button id="top" aria-label="Back to top" title="Back to top"><svg aria-hidden="true"><use href="assets/icons.svg#arrow-up"/></svg></button>
+    </aside>
+    <div popover id="finder">
+      <label for="jumpSearch">Jump to a provider</label>
+      <input type="search" id="jumpSearch" autofocus placeholder="Type a name, e.g. ntlfy">
+      <div id="matches"></div>
+    </div>
   </main>
   <footer class="wrap">
     <a href="CONTRIBUTING.html">Contribute</a>
