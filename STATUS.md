@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-114-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-115-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-26 18:08 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-27 07:44 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **107** | **0** | **3** | **0** | **4** | **0** | **0** |
+| **109** | **0** | **3** | **0** | **3** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -31,7 +31,6 @@ These services did not return a clean response. Please verify before relying on 
 | [Vultr](https://vultr.com) | ☁️ VPS & Cloud Infrastructure | 🛡️ Blocked | `403` | Site is up but refused the automated check (bot protection). |
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
-| [Freehostia](https://freehostia.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 
 ## 🗂️ By Category
@@ -82,7 +81,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 35/39 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 36/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -100,7 +99,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
 | [FreeFlarum](https://freeflarum.com) | 🟢 Online | `200` |
-| [Freehostia](https://freehostia.com) | ⚠️ Error | `000` |
+| [Freehostia](https://freehostia.com) | 🟢 Online | `200` |
 | [FreeHostingNoAds](https://freehostingnoads.net) | 🟢 Online | `200` |
 | [Gigalixir](https://www.gigalixir.com/pricing) | 🟢 Online | `200` |
 | [HelioHost](https://heliohost.org) | 🟢 Online | `200` |
@@ -160,10 +159,11 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 15/15 online</summary>
+<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 16/16 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
+| [AgencyX](https://agencyx.dev/pricing) | 🟢 Online | `200` |
 | [Anvil](https://anvil.works/pricing) | 🟢 Online | `200` |
 | [Appsmith](https://www.appsmith.com/pricing) | 🟢 Online | `200` |
 | [Benchlight](https://benchlight.dev) | 🟢 Online | `200` |
